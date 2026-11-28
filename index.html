@@ -12,6 +12,7 @@
       --accent: #16a34a;
       --accent-hover: #15803d;
       --gold: #eab308;
+      --sky: #38bdf8;
       --text: #f8fafc;
       --muted: #cbd5e1;
       --border: rgba(255, 255, 255, 0.12);
@@ -22,6 +23,11 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+    }
+
+
+    html {
+      scroll-behavior: smooth;
     }
 
 
@@ -101,7 +107,7 @@
 
 
     .container {
-      max-width: 780px;
+      max-width: 860px;
       margin: 0 auto;
       padding: 20px 16px;
     }
@@ -139,7 +145,25 @@
     .lead {
       color: var(--muted);
       font-size: 15px;
+      margin-bottom: 16px;
+    }
+
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
       margin-bottom: 20px;
+    }
+
+
+    .trust-pill {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      color: #e2e8f0;
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 8px;
     }
 
 
@@ -195,9 +219,9 @@
 
 
     .stat-num {
-      font-size: 22px;
+      font-size: 20px;
       font-weight: 700;
-      color: #38bdf8;
+      color: var(--sky);
       margin-bottom: 4px;
     }
 
@@ -219,352 +243,9 @@
 
     .section h2 {
       font-size: 19px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       color: #fff;
     }
 
 
-    .section p {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 10px;
-    }
-
-
-    .info-list {
-      list-style: none;
-      display: grid;
-      gap: 8px;
-      font-size: 14px;
-      color: var(--text);
-    }
-
-
-    .info-list li {
-      background: var(--card-2);
-      padding: 10px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-    }
-
-
-    .videos-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      margin-top: 10px;
-    }
-
-
-    @media (min-width: 640px) {
-      .stats-grid {
-        grid-template-columns: repeat(4, 1fr);
-      }
-      .videos-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-
-    .video-card {
-      background: var(--card-2);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px;
-    }
-
-
-    .video-tag {
-      display: inline-block;
-      font-size: 11px;
-      background: rgba(234, 179, 8, 0.18);
-      color: #fde047;
-      padding: 3px 8px;
-      border-radius: 6px;
-      margin-bottom: 6px;
-      font-weight: 700;
-    }
-
-
-    .video-title {
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 4px;
-    }
-
-
-    .video-desc {
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-
-    .form-group {
-      margin-bottom: 12px;
-    }
-
-
-    label {
-      display: block;
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 5px;
-      color: #e2e8f0;
-    }
-
-
-    input, select {
-      width: 100%;
-      padding: 11px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: #081327;
-      color: var(--text);
-      font-size: 14px;
-    }
-
-
-    .btn-submit {
-      width: 100%;
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      padding: 13px;
-      border-radius: 10px;
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
-      margin-top: 6px;
-    }
-
-
-    .btn-submit:hover {
-      background: var(--accent-hover);
-    }
-
-
-    .notice {
-      margin-top: 10px;
-      font-size: 12px;
-      color: #cbd5e1;
-      background: rgba(15, 23, 42, 0.7);
-      padding: 10px 12px;
-      border-radius: 8px;
-      border-left: 3px solid var(--gold);
-    }
-
-
-    .support-box {
-      background: rgba(22, 163, 74, 0.12);
-      border: 1px solid rgba(34, 197, 94, 0.3);
-      border-radius: 10px;
-      padding: 14px;
-      margin-top: 10px;
-      font-size: 14px;
-    }
-
-
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 12px;
-      margin-top: 24px;
-      padding: 0 16px;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="brand">
-      <div class="flag">TR</div>
-      <div>
-        <div class="brand-title">Fournisseur Turquie</div>
-        <div class="brand-sub">GROSSISTE · ISTANBUL → AFRIQUE &amp; +190 PAYS</div>
-      </div>
-    </div>
-    <a class="btn-wa" href="https://wa.me/905344689605?text=Bonjour%20Kerem%20Demir%2C%20je%20souhaite%20commander%20des%20balles%20de%20friperie." target="_blank" rel="noopener">WhatsApp</a>
-  </header>
-
-
-  <main class="container">
-    <div class="badge">
-      <span class="dot"></span>
-      <span>Stock disponible · Expédition chaque semaine</span>
-    </div>
-
-
-    <h1>+1 000 balles disponibles en stock permanent à Istanbul</h1>
-    <p class="lead">
-      Friperie et chaussures de qualité expédiées directement par cargo aérien ou maritime international vers l'Afrique (Cameroun, Congo, RDC, Gabon, Sénégal, Côte d'Ivoire) et <strong>+190 pays</strong>. Offres dès <strong>60 000 FCFA</strong> (~100 USD) — démarrez dès <strong>1 balle test</strong>.
-    </p>
-
-
-    <div class="cta-group">
-      <a class="btn-primary" href="#commande">Commander / Choisir mon moyen de paiement</a>
-      <a class="btn-secondary" href="#videos">Voir les vidéos de réception clients</a>
-    </div>
-
-
-    <div class="stats-grid">
-      <div class="stat-box">
-        <div class="stat-num">+1 000</div>
-        <div class="stat-label">balles en stock à Istanbul</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">+190</div>
-        <div class="stat-label">pays desservis à l'international</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">60 000 F</div>
-        <div class="stat-label">offres à partir de</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">3 jours</div>
-        <div class="stat-label">remboursement si commande annulée</div>
-      </div>
-    </div>
-
-
-    <section class="section">
-      <h2>Direction &amp; Contact Direct Istanbul</h2>
-      <ul class="info-list">
-        <li><strong>Directeur commercial :</strong> Kerem Demir (Istanbul, Turquie)</li>
-        <li><strong>Ligne WhatsApp officielle Turquie :</strong> +90 534 468 96 05</li>
-        <li><strong>Couverture de livraison :</strong> Afrique centrale, Afrique de l'Ouest et <strong>+190 pays</strong> (cargo aérien &amp; maritime)</li>
-      </ul>
-    </section>
-
-
-    <section class="section" id="videos">
-      <h2>Vidéos de Réception Clients &amp; Balles</h2>
-      <p>Aperçu des réceptions de ballots et retours de revendeurs avant expédition ou à l'arrivée :</p>
-      <div class="videos-grid">
-        <div class="video-card">
-          <span class="video-tag">RÉCEPTION CLIENT</span>
-          <div class="video-title">Ouverture de ballot — Douala, Cameroun</div>
-          <div class="video-desc">Vérification du tri, des pièces propres et du poids annoncé sur la balle reçue.</div>
-        </div>
-        <div class="video-card">
-          <span class="video-tag">RÉCEPTION CLIENT</span>
-          <div class="video-title">Arrivage friperie — Kinshasa, RDC</div>
-          <div class="video-desc">Témoignage acheteur sur la rotation rapide des articles en boutique.</div>
-        </div>
-        <div class="video-card">
-          <span class="video-tag">DÉPÔT ISTANBUL</span>
-          <div class="video-title">Préparation &amp; scellage des balles (+1 000 en stock)</div>
-          <div class="video-desc">Contrôle visuel des lots avant chargement fret aérien ou maritime.</div>
-        </div>
-        <div class="video-card">
-          <span class="video-tag">LIVRAISON MONDIALE</span>
-          <div class="video-title">Expédition vers +190 pays</div>
-          <div class="video-desc">Suivi de l'envoi et confirmation de réception avec facture envoyée par e-mail.</div>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="section" id="commande">
-      <h2>Préparer la Commande, E-mail &amp; Paiement</h2>
-      <p>Renseignez votre adresse e-mail et votre moyen de paiement (<strong>aucun virement bancaire</strong>). Après confirmation du paiement, la facture est envoyée automatiquement par e-mail. En cas d'annulation d'une commande payée, le remboursement s'effectue sous <strong>3 jours</strong>.</p>
-
-
-      <form id="orderForm">
-        <div class="form-group">
-          <label for="clientName">Nom complet ou nom de votre boutique</label>
-          <input id="clientName" type="text" placeholder="Ex. Boutique Étoile / Nom complet" required />
-        </div>
-
-
-        <div class="form-group">
-          <label for="clientEmail">Adresse e-mail (pour réception de la facture automatique)</label>
-          <input id="clientEmail" type="email" placeholder="exemple@email.com" required />
-        </div>
-
-
-        <div class="form-group">
-          <label for="destinationCountry">Pays de destination (+190 pays)</label>
-          <input id="destinationCountry" type="text" placeholder="Ex. Cameroun, Congo, RDC, Sénégal, France..." required />
-        </div>
-
-
-        <div class="form-group">
-          <label for="baleChoice">Quantité / Offre souhaitée</label>
-          <select id="baleChoice" required>
-            <option value="1 balle test (dès 60 000 FCFA)">1 balle test (dès 60 000 FCFA)</option>
-            <option value="2 à 5 balles (Tarif grossiste)">2 à 5 balles (Tarif grossiste)</option>
-            <option value="10+ balles (Fret aérien ou maritime)">10+ balles (Fret aérien ou maritime)</option>
-          </select>
-        </div>
-
-
-        <div class="form-group">
-          <label for="paymentMethod">Moyen de paiement (hors virement)</label>
-          <select id="paymentMethod" required>
-            <option value="Mobile Money (MTN / Orange / Airtel)">Mobile Money (MTN / Orange / Airtel)</option>
-            <option value="Carte bancaire en ligne (Visa / Mastercard)">Carte bancaire en ligne (Visa / Mastercard)</option>
-            <option value="Paiement mobile / transfert instantané hors virement">Paiement mobile / transfert instantané hors virement</option>
-          </select>
-        </div>
-
-
-        <button class="btn-submit" type="submit">Envoyer la demande sur WhatsApp (+90 534 468 96 05)</button>
-
-
-        <div id="formFeedback" class="notice" style="display:none;"></div>
-      </form>
-
-
-      <div class="notice">
-        <strong>Facturation &amp; Remboursement :</strong> Dès validation du paiement, une facture est envoyée automatiquement à votre adresse e-mail. Toute commande annulée après paiement ouvre droit à un remboursement sous <strong>3 jours</strong>.
-      </div>
-    </section>
-
-
-    <section class="section" id="support">
-      <h2>Support d'Aide &amp; Assistance</h2>
-      <p>Besoin d'aide pour choisir vos balles, estimer le fret vers votre pays ou suivre une commande ?</p>
-      <div class="support-box">
-        <strong>Contact direct :</strong> Kerem Demir — WhatsApp : <strong>+90 534 468 96 05</strong><br />
-        <strong>Assistance :</strong> Réponse sur WhatsApp pour devis, suivi d'expédition (+190 pays), facture par e-mail et demandes de remboursement sous 3 jours.
-      </div>
-    </section>
-  </main>
-
-
-  <footer>
-    Fournisseur Turquie · Direction : Kerem Demir · WhatsApp : +90 534 468 96 05 · +190 pays
-  </footer>
-
-
-  <script>
-    document.getElementById("orderForm").addEventListener("submit", function (e) {
-      e.preventDefault();
-      const name = document.getElementById("clientName").value.trim();
-      const email = document.getElementById("clientEmail").value.trim();
-      const country = document.getElementById("destinationCountry").value.trim();
-      const bale = document.getElementById("baleChoice").value;
-      const payment = document.getElementById("paymentMethod").value;
-
-
-      const feedback = document.getElementById("formFeedback");
-      feedback.style.display = "block";
-      feedback.textContent =
-        "Demande prête pour " + email + " — Facture envoyée automatiquement par e-mail après paiement (" + payment + "). Remboursement sous 3 jours en cas d'annulation.";
-
-
-      const message =
-        "Bonjour Kerem Demir (Fournisseur Turquie), je souhaite commander :\n" +
-        "- Nom / Boutique : " + name + "\n" +
-        "- E-mail (facture auto) : " + email + "\n" +
-        "- Destination : " + country + "\n" +
-        "- Offre : " + bale + "\n" +
-        "- Paiement (sans virement) : " + payment + "\n" +
-        "- Note : Facture automatique par e-mail après paiement ; remboursement sous 3 jours si annulé.";
-
-
-      const url = "https://wa.me/905344689605?text=" + encodeURIComponent(message);
-      window.open(url, "_blank", "noopener");
-    });
-  </script>
-</body>
-</html>
+    .section
