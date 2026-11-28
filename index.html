@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fournisseur Turquie — Balles Friperie &amp; Nike en Gros</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.5;
+      padding: 16px;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      background: #16a34a;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    p { color: #cbd5e1; margin-bottom: 10px; font-size: 15px; }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h2 { font-size: 18px; margin-bottom: 10px; color: #38bdf8; }
+    ul { padding-left: 18px; color: #e2e8f0; }
+    li { margin-bottom: 6px; font-size: 14px; }
+    .form-row { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+    select, input {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 8px;
+      border: 1px solid #475569;
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 15px;
+    }
+    .btn-wa {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: #22c55e;
+      color: #052e16;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 13px 16px;
+      border-radius: 10px;
+      font-size: 16px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="badge">+1 000 balles disponibles en stock</div>
+      <h1>Fournisseur Turquie</h1>
+      <p>Grossiste friperie (balles de vêtements et baskets Nike Grade A) depuis Istanbul vers l'Afrique : Cameroun, RDC, Gabon, Sénégal.</p>
+      <p><strong>Départ à partir de 60 000 FCFA</strong> (~100 USD) — Polos (~45 kg), pantalons, robes et sneakers Nike.</p>
+      <a id="waTop" class="btn-wa" href="https://wa.me/905344689605?text=Bonjour%20Fournisseur%20Turquie%2C%20je%20souhaite%20recevoir%20le%20catalogue%20des%20balles." target="_blank" rel="noopener">
+        Commander / Demander le catalogue sur WhatsApp
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>Logistique &amp; Délais</h2>
+      <ul>
+        <li><strong>Fret aérien direct :</strong> 5 à 8 jours ouvrés vers Douala / Yaoundé (réexpédition possible vers Bafoussam, etc., et partenaires comme Authentik Express pour la RDC).</li>
+        <li><strong>Groupage maritime :</strong> 30 à 40 jours selon destination.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Sécurité &amp; Garanties (100 % à distance)</h2>
+      <ul>
+        <li>Pas de boutique physique ni d'appel vidéo en direct : tout se fait à distance avec preuves claires.</li>
+        <li>Bon de commande officiel avant expédition.</li>
+        <li>Vidéo nominative de la balle avec le nom du client et la date avant le départ.</li>
+        <li>Lettre de transport aérien / cargo officielle (LTA / waybill).</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Préparer votre message WhatsApp</h2>
+      <div class="form-row">
+        <select id="pays">
+          <option value="Cameroun">Cameroun</option>
+          <option value="RDC">RDC</option>
+          <option value="Gabon">Gabon</option>
+          <option value="Sénégal">Sénégal</option>
+          <option value="Autre pays">Autre pays</option>
+        </select>
+        <input id="ville" type="text" placeholder="Votre ville (ex. Douala, Bafoussam, Kinshasa...)" />
+        <select id="produit">
+          <option value="Balles (dès 60 000 FCFA)">Balles (dès 60 000 FCFA)</option>
+          <option value="Balle Polos (~45 kg)">Balle Polos (~45 kg)</option>
+          <option value="Pantalons / Robes">Pantalons / Robes</option>
+          <option value="Baskets Nike Premium Grade A">Baskets Nike Premium Grade A</option>
+        </select>
+      </div>
+      <a id="waForm" class="btn-wa" href="#" target="_blank" rel="noopener">
+        Envoyer ma demande sur WhatsApp (+90 534 468 96 05)
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const paysEl = document.getElementById("pays");
+    const villeEl = document.getElementById("ville");
+    const produitEl = document.getElementById("produit");
+    const waForm = document.getElementById("waForm");
+
+    function majLien() {
+      const pays = paysEl.value;
+      const ville = villeEl.value.trim() || "non précisée";
+      const produit = produitEl.value;
+      const texte = `Bonjour Fournisseur Turquie, je suis intéressé(e) par : ${produit}. Pays : ${pays}, Ville : ${ville}. Merci de m'envoyer les détails et garanties.`;
+      waForm.href = `https://wa.me/905344689605?text=${encodeURIComponent(texte)}`;
+    }
+
+    paysEl.addEventListener("change", majLien);
+    villeEl.addEventListener("input", majLien);
+    produitEl.addEventListener("change", majLien);
+    majLien();
+  </script>
+</body>
+</html>
